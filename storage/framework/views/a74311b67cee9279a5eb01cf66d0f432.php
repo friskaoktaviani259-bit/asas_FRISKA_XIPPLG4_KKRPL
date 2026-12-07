@@ -1,1 +1,0 @@
-<?php /**PATH C:\laragon\www\ujianfris\resources\views/layouts/app.blade.php ENDPATH**/ ?>
